@@ -29,7 +29,7 @@ if app_mode == "HOME":
     # Title
     st.markdown(
         """
-        <h1 style='text-align: center; color: #4CAF50;'>AgriSens: Smart Disease Detection</h1>
+        <h1 style='text-align: center; color: #4CAF50;'>AgriRaksha: Smart Disease Detection</h1>
         <p style='text-align: center; font-size: 18px;'>
         Empowering Farmers with AI-Powered Plant Disease Recognition.<br>
         Upload plant images to detect diseases accurately and access actionable insights.
@@ -42,7 +42,7 @@ if app_mode == "HOME":
     st.markdown("### Features")
     col1, col2, col3 = st.columns([1, 1, 1])
     with col1:
-        st.image("image1.png", caption="Disease Detection", use_column_width=True)
+        st.image("Diseases.png", caption="Disease Detection", use_column_width=True)
         st.write("Identify plant diseases with AI.")
     with col2:
         st.image("image3.1.png", caption="Actionable Insights", use_column_width=True)
@@ -65,7 +65,7 @@ if app_mode == "HOME":
     st.markdown(
     """
     <div style="text-align: center; margin-top: 50px; font-size: 14px; color: #666;">
-        Developed by <b><a href="https://agrisens.netlify.app/" target="_blank" style="color: #666; text-decoration: none;">Team AgriSens</a></b> | Powered by Streamlit
+        Developed by <b><a href="https://agrisens.netlify.app/" target="_blank" style="color: #666; text-decoration: none;">Team AgriRaksha</a></b> | Powered by Streamlit
     </div>
     """,
     unsafe_allow_html=True,
