@@ -2,9 +2,6 @@
     <h1>AgriRaksha : AI-POWERED SMART FARMING ASSISTANT</h1>
 </div>
 
-<div align="center">
-    <h3>Link : https://agrisens.netlify.app/ </h3>
-</div>
 
 ![Screenshot 2025-01-22 210034](https://github.com/user-attachments/assets/5b945e7d-bbb0-4463-b06f-681445e102bd)
 
@@ -13,7 +10,7 @@
 > 
 > A new, significantly updated version of the Crop Recommendation System with extra features is now available: **AI-Powered Crop Recommendation System for India: District and Month-Specific Insights for Optimized Agricultural Practices**.
 > 
-> 👉 **[Click here to visit the new repository](https://github.com/ravikant-diwakar/MAJOR-PROJECT_8TH-SEM)**
+
 
 
 ## Overview
@@ -26,7 +23,6 @@ Smart Farming Assistant is an innovative solution that uses advanced technology 
 
 - [IEEE : Smart Crop Recommendation System with Plant Disease Identification](https://ieeexplore.ieee.org/document/10738975)
 
-- You can view the research paper directly here : [View Paper](https://github.com/ravikant-diwakar/AgriSens/blob/master/IEEE_Paper_Smart_Crop_Recommendation_System_with_Plant_Disease_Identification.pdf)
 
 
 ## Features
@@ -116,9 +112,7 @@ These two models are integrated into the Smart Crop Recommendation System with P
 
 
 
-| Accuracy Comparison Graph of all models |
-|---------------------------|
-![1](https://github.com/ravikant-diwakar/AgriSens-SMART-CROP-RECOMMENDATION-SYSTEM-WITH-PLANT-DISEASE-IDENTIFICATION/assets/110620635/604bd0b3-5161-48e2-aef0-28267fd85aac)
+
 
 > The **Accuracy vs Crop Graphs** visualize the performance of different algorithms in crop recommendation accuracy.
 
